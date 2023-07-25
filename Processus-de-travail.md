@@ -8,7 +8,7 @@ flowchart TD
     TaskAvail --> Assign[Assignation de la tâche]
     Assign --> Branch[Création d'une branche \ndécrivant l'ajout et faisant \nréférence à la tâche]
     Branch --> BranchPub["Publication de la branche \n(suivi de l'état d'avancement)"]
-    BranchPub --> Spec[Ecriture de tests (spécifications par des exemples)]
+    BranchPub --> Spec["Ecriture de tests (spécifications par des exemples)"]
     Spec --> Work[Développement de la fonctionnalité \nTravail sur le code]
     Work --> Commit[Commit fréquents détaillant \néventuellement le travail déjà \naccompli]
     Commit --> Eval{"Tous tests verts ? \n(Répond à la tâche ?)"}

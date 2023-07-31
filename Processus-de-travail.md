@@ -47,3 +47,9 @@ prépondérante les décisions, en particulier concernant l'interface utilisateu
 
 # Développement
 Le projet est conduit par les tests et exemples. La manière de travailler sera donc très proche du `Test Driven Development` (TDD) ou du `Test First Programming` (TFP). Concernant la manière de travailler, en particulier de spécifier ce qui est attendu, nous utiliserons un mélange de `Test is Spec` et de `Spec by Example`.
+
+# Répartition
+- Responsable backend : Kevin
+- Responsable frontend : Bastian
+- Responsable sécurité : Flavio
+- Reste et support : Kévin & Flavio

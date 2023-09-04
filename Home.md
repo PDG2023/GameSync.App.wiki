@@ -1,5 +1,5 @@
-Welcome to the GameSync.App wiki!
+Bienvenu sur le wiki de l'application GameSync
 
-You can find the work process of this repo in the [Processus de travail](../Processus-de-travail) page.
+Vous retrouverez le processus de travail dans la page [Processus de travail](../Processus-de-travail).
 
-You can now find a simplified schematic of the architecture in [Architecture simplifiée](../Architecture-simplifi%C3%A9e).
+Une architecture simplifiée se trouve dans la page [Architecture simplifiée](../Architecture-simplifi%C3%A9e).

@@ -7,7 +7,7 @@
 
 ![image](https://github.com/PDG2023/GameSync.App/assets/71434466/b83fb612-adc0-4e4d-8cb1-8e07840e673d)
 
-# Architecture sur un ordinateur local (développement)
+# Architecture sur un ordinateur local avec Docker Compose
 ![image](https://github.com/PDG2023/GameSync.App/assets/71434466/50d870c4-1df5-4cbd-901d-6bff17234ba3)
 
 

@@ -8,7 +8,7 @@
 ![image](https://github.com/PDG2023/GameSync.App/assets/71434466/b83fb612-adc0-4e4d-8cb1-8e07840e673d)
 
 # Architecture sur un ordinateur local (développement)
-![image](https://github.com/PDG2023/GameSync.App/assets/71434466/214a0982-3389-4848-b751-10b6d355ad10)
+![image](https://github.com/PDG2023/GameSync.App/assets/71434466/50d870c4-1df5-4cbd-901d-6bff17234ba3)
 
 
 

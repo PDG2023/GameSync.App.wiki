@@ -4,4 +4,4 @@ Vous retrouverez le processus de travail dans la page [Processus de travail](./P
 
 Une architecture simplifiée se trouve dans la page [Architecture simplifiée](./Architecture-simplifi%C3%A9e).
 
-Les instructions de lancement d'un environnement local se trouvent dans la page 
+Les instructions de lancement d'un environnement local se trouvent dans la page [Instructions de lancement](./Instructions-de-lancement)

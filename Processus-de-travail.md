@@ -53,3 +53,6 @@ Le projet est conduit par les tests et exemples. La manière de travailler sera 
 - Responsable frontend : Bastian
 - Responsable sécurité : Flavio
 - Reste et support : Kévin & Flavio
+
+# Instructions de contribution
+Un nouveau contributeur devra suivre le processus décrit ci-dessus. Pour ajouter de nouvelle fonctionnalités, il pourra créer une issue avec la proposition. Cette dernière sera discutée et une fois bien définie et acceptée, on aura une nouvelle tâche et le processus standard ci-dessus pourra être suivi.
